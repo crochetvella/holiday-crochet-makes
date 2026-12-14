@@ -1,0 +1,5 @@
+# Holiday Crochet Makes
+
+December is a lovely time to slow down with a hook, a basket of yarn, and a list of people you want to surprise. Small projects are especially satisfying: a mug cozy for a neighbor, a snowflake ornament for a teacher, a soft scarf for a friend, or a tiny amigurumi reindeer tucked into a gift bag. Choose colors that feel personal rather than following a strict theme, and add a handwritten note explaining the stitches you used.
+
+If you need ideas that finish in an evening or two, browse [holiday crochet makes for handmade December gifts](https://crochetvella.com/product-category/christmas/) and pick one design to repeat in different shades. Repetition builds confidence, helps you use leftover yarn, and makes a coordinated set feel intentional. Wash finished pieces gently, block lace before wrapping, and keep a few spare buttons and ribbons nearby for final touches. On quiet nights, [Crochet Vella's pattern archive for winter evenings](https://crochetvella.com/) offers plenty of inspiration for the next handmade present.
